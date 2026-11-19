@@ -1,4 +1,4 @@
-FROM docker.io/almalinux/9-init:latest
+FROM docker.io/almalinux/10-init:latest
 
 RUN dnf -y install dnf-utils; dnf -y update
 RUN dnf -y install logrotate httpd php
